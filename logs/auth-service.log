@@ -1,0 +1,92 @@
+2025-12-30 13:16:08,650 | DEBUG | auth-service | requestId=req-421bbd step=request_received method=GET path=/
+2025-12-30 13:16:08,650 | INFO | auth-service | requestId=req-421bbd method=GET path=/ status=404 duration=0.001s clientIp=127.0.0.1
+2025-12-30 13:16:09,358 | DEBUG | auth-service | requestId=req-45476a step=request_received method=GET path=/favicon.ico
+2025-12-30 13:16:09,359 | INFO | auth-service | requestId=req-45476a method=GET path=/favicon.ico status=404 duration=0.001s clientIp=127.0.0.1
+2025-12-30 13:17:45,495 | DEBUG | auth-service | requestId=req-31b828 step=request_received method=GET path=/simulate-error
+2025-12-30 13:17:45,497 | INFO | auth-service | requestId=req-0e0e53 message=simulate_error_started
+2025-12-30 13:17:45,498 | ERROR | auth-service | requestId=req-0e0e53 message=unhandled_exception
+Traceback (most recent call last):
+  File "D:\rico\logging\api\main.py", line 179, in simulate_error
+    result = 10 / 0  # ERROR DISENGAJA
+             ~~~^~~
+ZeroDivisionError: division by zero
+2025-12-30 13:17:45,499 | INFO | auth-service | requestId=req-31b828 method=GET path=/simulate-error status=500 duration=0.003s clientIp=127.0.0.1
+2025-12-30 13:17:46,088 | DEBUG | auth-service | requestId=req-a4d2bf step=request_received method=GET path=/favicon.ico
+2025-12-30 13:17:46,089 | INFO | auth-service | requestId=req-a4d2bf method=GET path=/favicon.ico status=404 duration=0.001s clientIp=127.0.0.1
+2025-12-30 13:19:06,697 | DEBUG | auth-service | requestId=req-952d48 step=request_received method=GET path=/simulate-error
+2025-12-30 13:19:06,698 | INFO | auth-service | requestId=req-ab3791 message=simulate_error_started
+2025-12-30 13:19:06,698 | ERROR | auth-service | requestId=req-ab3791 message=unhandled_exception
+Traceback (most recent call last):
+  File "D:\rico\logging\api\main.py", line 179, in simulate_error
+    result = 10 / 0
+             ~~~^~~
+ZeroDivisionError: division by zero
+2025-12-30 13:19:06,699 | INFO | auth-service | requestId=req-952d48 method=GET path=/simulate-error status=500 duration=0.001s clientIp=127.0.0.1
+2025-12-30 13:22:31,809 | DEBUG | auth-service | requestId=req-864cc0 step=request_received method=GET path=/fatak
+2025-12-30 13:22:31,810 | INFO | auth-service | requestId=req-864cc0 method=GET path=/fatak status=404 duration=0.001s clientIp=127.0.0.1
+2025-12-30 13:22:35,154 | DEBUG | auth-service | requestId=req-200d89 step=request_received method=GET path=/critical
+2025-12-30 13:22:35,156 | CRITICAL | auth-service | requestId=req-587d5f message=database_connection_lost
+2025-12-30 13:22:35,156 | INFO | auth-service | requestId=req-200d89 method=GET path=/critical status=503 duration=0.002s clientIp=127.0.0.1
+2025-12-30 13:24:02,460 | DEBUG | auth-service | requestId=req-0689ca step=request_received method=GET path=/api/v1/profile/rico
+2025-12-30 13:24:02,461 | INFO | auth-service | requestId=req-36d41f username=rico message=get_profile
+2025-12-30 13:24:02,461 | DEBUG | auth-service | requestId=req-36d41f step=query_user_profile
+2025-12-30 13:24:02,462 | INFO | auth-service | requestId=req-0689ca method=GET path=/api/v1/profile/rico status=200 duration=0.002s clientIp=127.0.0.1
+2025-12-30 14:44:25,378 | DEBUG | auth-service | requestId=req-f67e81 step=request_received method=POST path=/api/v1/divide
+2025-12-30 14:44:25,382 | DEBUG | auth-service | requestId=req-515b70 step=divide_start
+2025-12-30 14:44:25,384 | ERROR | auth-service | requestId=req-515b70 step=parse_json_failed error=Expecting value: line 1 column 1 (char 0)
+2025-12-30 14:44:25,385 | INFO | auth-service | requestId=req-f67e81 method=POST path=/api/v1/divide status=400 duration=0.006s clientIp=127.0.0.1
+2025-12-30 14:47:55,445 | DEBUG | auth-service | requestId=req-d2ac7e step=request_received method=POST path=/api/v1/divide
+2025-12-30 14:47:55,445 | DEBUG | auth-service | requestId=req-4bfeb7 step=divide_start
+2025-12-30 14:47:55,445 | DEBUG | auth-service | requestId=req-4bfeb7 payload_keys=['a', 'b']
+2025-12-30 14:47:55,445 | DEBUG | auth-service | requestId=req-4bfeb7 step=calculate a=10 b=2
+2025-12-30 14:47:55,446 | INFO | auth-service | requestId=req-4bfeb7 a=10 b=2 result=5.0 execution_time_ms=0.63
+2025-12-30 14:47:55,446 | INFO | auth-service | requestId=req-d2ac7e method=POST path=/api/v1/divide status=200 duration=0.001s clientIp=127.0.0.1
+2025-12-30 14:48:28,637 | DEBUG | auth-service | requestId=req-8d17f0 step=request_received method=POST path=/api/v1/divide
+2025-12-30 14:48:28,637 | DEBUG | auth-service | requestId=req-d53b98 step=divide_start
+2025-12-30 14:48:28,638 | DEBUG | auth-service | requestId=req-d53b98 payload_keys=['a', 'b']
+2025-12-30 14:48:28,638 | WARNING | auth-service | requestId=req-d53b98 a=10 b=0 reason=division_by_zero
+2025-12-30 14:48:28,639 | INFO | auth-service | requestId=req-8d17f0 method=POST path=/api/v1/divide status=400 duration=0.002s clientIp=127.0.0.1
+2025-12-30 14:49:10,990 | DEBUG | auth-service | requestId=req-b776c3 step=request_received method=POST path=/api/v1/divide
+2025-12-30 14:49:10,990 | DEBUG | auth-service | requestId=req-555320 step=divide_start
+2025-12-30 14:49:10,990 | DEBUG | auth-service | requestId=req-555320 payload_keys=['a', 'b']
+2025-12-30 14:49:10,990 | DEBUG | auth-service | requestId=req-555320 step=calculate a=sepuluh b=2
+2025-12-30 14:49:10,990 | ERROR | auth-service | requestId=req-555320 step=calculation_failed error=unsupported operand type(s) for /: 'str' and 'int'
+Traceback (most recent call last):
+  File "D:\rico\logging\api\main.py", line 275, in divide
+    result = a / b
+             ~~^~~
+TypeError: unsupported operand type(s) for /: 'str' and 'int'
+2025-12-30 14:49:10,992 | INFO | auth-service | requestId=req-b776c3 method=POST path=/api/v1/divide status=500 duration=0.003s clientIp=127.0.0.1
+2025-12-30 14:54:50,175 | DEBUG | auth-service | requestId=req-ab5d88 step=request_received method=POST path=/api/v1/divide
+2025-12-30 14:54:50,178 | DEBUG | auth-service | requestId=req-3d0a28 step=divide_start
+2025-12-30 14:54:50,179 | DEBUG | auth-service | requestId=req-3d0a28 payload_keys=['a', 'b']
+2025-12-30 14:54:50,180 | ERROR | auth-service | requestId=req-3d0a28 a=10 b=0 reason=division_by_zero
+2025-12-30 14:54:50,180 | INFO | auth-service | requestId=req-ab5d88 method=POST path=/api/v1/divide status=400 duration=0.005s clientIp=127.0.0.1
+2025-12-30 15:06:17,049 | DEBUG | auth-service | requestId=req-6cf978 step=request_received method=GET path=/critical
+2025-12-30 15:06:17,051 | CRITICAL | auth-service | requestId=req-951975 message=database_connection_lost
+2025-12-30 15:06:17,052 | INFO | auth-service | requestId=req-6cf978 method=GET path=/critical status=503 duration=0.002s clientIp=127.0.0.1
+2025-12-30 15:06:20,708 | DEBUG | auth-service | requestId=req-c0bd95 step=request_received method=GET path=/critical
+2025-12-30 15:06:20,708 | CRITICAL | auth-service | requestId=req-b98836 message=database_connection_lost
+2025-12-30 15:06:20,709 | INFO | auth-service | requestId=req-c0bd95 method=GET path=/critical status=503 duration=0.001s clientIp=127.0.0.1
+2025-12-30 15:07:07,598 | DEBUG | auth-service | requestId=req-395a49 step=request_received method=GET path=/critical
+2025-12-30 15:07:07,598 | CRITICAL | auth-service | requestId=req-a2ddfd message=database_connection_lost
+2025-12-30 15:07:07,599 | INFO | auth-service | requestId=req-395a49 method=GET path=/critical status=503 duration=0.001s clientIp=127.0.0.1
+2025-12-30 15:07:08,691 | DEBUG | auth-service | requestId=req-9443c4 step=request_received method=GET path=/critical
+2025-12-30 15:07:08,692 | CRITICAL | auth-service | requestId=req-96cc93 message=database_connection_lost
+2025-12-30 15:07:08,692 | INFO | auth-service | requestId=req-9443c4 method=GET path=/critical status=503 duration=0.001s clientIp=127.0.0.1
+2025-12-30 15:07:14,081 | DEBUG | auth-service | requestId=req-1dd981 step=request_received method=POST path=/api/v1/divide
+2025-12-30 15:07:14,083 | DEBUG | auth-service | requestId=req-4a6fed step=divide_start
+2025-12-30 15:07:14,083 | DEBUG | auth-service | requestId=req-4a6fed payload_keys=['a', 'b']
+2025-12-30 15:07:14,083 | DEBUG | auth-service | requestId=req-4a6fed step=calculate a=10 b=2
+2025-12-30 15:07:14,083 | INFO | auth-service | requestId=req-4a6fed a=10 b=2 result=5.0 execution_time_ms=0.92
+2025-12-30 15:07:14,084 | INFO | auth-service | requestId=req-1dd981 method=POST path=/api/v1/divide status=200 duration=0.003s clientIp=127.0.0.1
+2025-12-30 15:07:15,326 | DEBUG | auth-service | requestId=req-bdb368 step=request_received method=POST path=/api/v1/divide
+2025-12-30 15:07:15,327 | DEBUG | auth-service | requestId=req-466ea0 step=divide_start
+2025-12-30 15:07:15,327 | DEBUG | auth-service | requestId=req-466ea0 payload_keys=['a', 'b']
+2025-12-30 15:07:15,327 | DEBUG | auth-service | requestId=req-466ea0 step=calculate a=10 b=2
+2025-12-30 15:07:15,328 | INFO | auth-service | requestId=req-466ea0 a=10 b=2 result=5.0 execution_time_ms=1.02
+2025-12-30 15:07:15,328 | INFO | auth-service | requestId=req-bdb368 method=POST path=/api/v1/divide status=200 duration=0.002s clientIp=127.0.0.1
+2025-12-30 15:07:45,938 | DEBUG | auth-service | requestId=req-108281 step=request_received method=GET path=/critical
+2025-12-30 15:07:45,938 | CRITICAL | auth-service | requestId=req-f895aa message=database_connection_lost
+2025-12-30 15:07:45,939 | INFO | auth-service | requestId=req-108281 method=GET path=/critical status=503 duration=0.001s clientIp=127.0.0.1
+2025-12-30 15:08:02,071 | DEBUG | auth-service | requestId=req-912beb step=request_received method=GET path=/critical
